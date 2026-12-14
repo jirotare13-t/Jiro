@@ -1,0 +1,6 @@
+{
+  "name": "Redline GP",
+  "description": "High-speed 3D arcade highway car racing game with customizable supercars, dynamic environments, near-miss combos, and nitro boost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
